@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "479744805233",
+    "firebase_url": "https://accident-system-c1571-default-rtdb.firebaseio.com",
+    "project_id": "accident-system-c1571",
+    "storage_bucket": "accident-system-c1571.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479744805233:android:01a5e054dc9000ad294ed0",
+        "android_client_info": {
+          "package_name": "com.example.road_accident"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIjZfhbjNVAX4SeXxWr5eIDXwa684BeB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
